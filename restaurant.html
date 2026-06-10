@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kay's Wine & Dine</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+  <h1>KAY'S WINE & DINE</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#reservation">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>Luxury Dining Experience</h2>
+    <p>Fine food. Elegant atmosphere. Unforgettable taste.</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>We serve carefully crafted meals inspired by modern fine dining.</p>
+</section>
+
+<section id="menu">
+  <h2>Signature Dishes</h2>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <img src="https://i.pinimg.com/736x/bd/14/d7/bd14d7b4111a142ce16c917bc5ee69f7.jpg">
+      <h3>Chef's signature lamb chops</h3>
+      <p>Chef's signature lamb chops, perfectly seared and seasoned, served tender and juicy with a rich, savory finish.</p>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://i.pinimg.com/736x/2a/2f/dc/2a2fdc761607b82677adaee0e469513f.jpg">
+      <h3>Pan-seared cod with pea purée and herb oil</h3>
+      <p><p>Pan-seared cod served with smooth pea purée and finished with a drizzle of fragrant herb oil for a light, elegant flavour.</p></p>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://i.pinimg.com/736x/2f/f9/af/2ff9aff8e1953fd7e6e9de59b3dca849.jpg">
+      <h3>Pappardelle with Caramelized Sea Scallops</h3>
+      <p>Wide pappardelle with golden seared scallops and a creamy roasted red pepper sauce.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="reservation" class="reservation">
+  <h2>Make a Reservation</h2>
+
+  <form class="reservation-form">
+
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="form-group">
+      <label for="time">Time</label>
+      <input type="time" id="time" name="time" required>
+    </div>
+
+    <div class="form-group">
+      <label for="guests">Number of Guests</label>
+      <select id="guests" name="guests" required>
+        <option value="" disabled selected>Select number of guests</option>
+        <option value="1">1 Person</option>
+        <option value="2">2 People</option>
+        <option value="3">3 People</option>
+        <option value="4+">4+ People</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn">Book Table</button>
+
+  </form>
+</section>
+
+<footer>
+  © 2026 Kay's Wine & Dine
+</footer>
+
+</body>
+</html>
